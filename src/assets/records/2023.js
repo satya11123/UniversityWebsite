@@ -1,0 +1,123 @@
+const record2023 = [
+  {
+    name: "RAHUL BHOI",
+    branch: "CHEM",
+    company: "CAPGEMINI",
+    package: "5.75 LPA",
+  },
+  {
+    name: "MADHUSMITA SWAIN",
+    branch: "CHEM",
+    company: "M/s Epsilon Carbon Pvt. Ltd",
+    package: "2.18 LPA",
+  },
+  {
+    name: "ANKESH KUMAR PANDA",
+    branch: "CHEM",
+    company: "RITCHER THEMIS MEDICARE",
+    package: "2.24 LPA",
+  },
+  {
+    name: "PRABIN PRAKASH NAYAK",
+    branch: "CHEM",
+    company: "RITCHER THEMIS MEDICARE",
+    package: "2.24 LPA",
+  },
+  {
+    name: "DEBAJIT SWAIN",
+    branch: "CHEM",
+    company: "MACLEODS PHARMA",
+    package: "2.86 LPA",
+  },
+  {
+    name: "SAMBIT KUMAR PATTNAYAK",
+    branch: "CHEM",
+    company: "MACLEODS PHARMA",
+    package: "2.86 LPA",
+  },
+  {
+    name: "AVISEK DASH",
+    branch: "CHEM",
+    company: "EXTRAMARKS",
+    package: "4.2 LPA",
+  },
+  {
+    name: "BHABAGRAHI SAHOO",
+    branch: "CHEM",
+    company: "MACLEODS PHARMA",
+    package: "2.86 LPA",
+  },
+  {
+    name: "MAHESH RATNA CHOUDHURY",
+    branch: "CHEM",
+    company: "MACLEODS PHARMA",
+    package: "2.86 LPA",
+  },
+  {
+    name: "SARTHAK MISHRA",
+    branch: "CHEM",
+    company: "MACLEODS PHARMA",
+    package: "2.86 LPA",
+  },
+  {
+    name: "SAGAR SUTAR",
+    branch: "CHEM",
+    company: "RITCHER THEMIS MEDICARE",
+    package: "2.24 LPA",
+  },
+  {
+    name: "SATYANARAYAN SABAT",
+    branch: "CHEM",
+    company: "CAPGEMINI",
+    package: "5.75 LPA",
+  },
+  {
+    name: "ABANI KUMAR SAMAL",
+    branch: "CHEM",
+    company: "GLEANMARK",
+    package: "2.5 LPA",
+  },
+  {
+    name: "ANUPAM BISWAS",
+    branch: "CHEM",
+    company: "JK PAPER MILLS",
+    package: "4.5 LPA",
+  },
+  {
+    name: "AATMARAM REGMI JAISI",
+    branch: "CHEM",
+    company: "INTELLIPAAT",
+    package: "9 LPA",
+  },
+  {
+    name: "SUMMIT SOURAV DASH",
+    branch: "CHEM",
+    company: "SAVANTIS SOLUTIONS",
+    package: "3 LPA",
+  },
+  {
+    name: "PRAGYA BANERJEE",
+    branch: "CHEM",
+    company: "STELIS BIOPHARMA",
+    package: "4.27 LPA",
+  },
+  {
+    name: "BALAGA LOKESH",
+    branch: "CHEM",
+    company: "CIPLA",
+    package: "2.7 LPA",
+  },
+  {
+    name: "PENUGUDURU GOKUL",
+    branch: "CHEM",
+    company: "CIPLA",
+    package: "2.7 LPA",
+  },
+  {
+    name: "ASARA MUKHESH",
+    branch: "CIVIL",
+    company: "DXC TECHNOLOGY",
+    package: "4.2 LPA",
+  },
+];
+export default record2023;
