@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/UniversityWebsite/static/css/main.f99d4735.css",
+    "main.js": "/UniversityWebsite/static/js/main.6b864f04.js",
+    "static/js/453.915f51c6.chunk.js": "/UniversityWebsite/static/js/453.915f51c6.chunk.js",
+    "static/media/about-optimized.mp4": "/UniversityWebsite/static/media/about-optimized.82f3e6042b1e4eacdff0.mp4",
+    "static/media/main-banner-optimized.mp4": "/UniversityWebsite/static/media/main-banner-optimized.1713768e99f298a992b6.mp4",
+    "static/media/vision.jpg": "/UniversityWebsite/static/media/vision.b4ec1c0a5ddc77f94c96.jpg",
+    "static/media/logo1.png": "/UniversityWebsite/static/media/logo1.16ca73e0ffef88472d38.png",
+    "static/media/gateleft.jpg": "/UniversityWebsite/static/media/gateleft.bada66bee844cbbcbe28.jpg",
+    "static/media/gateright.jpg": "/UniversityWebsite/static/media/gateright.b753d7d280f689df63cc.jpg",
+    "static/media/web.jpg": "/UniversityWebsite/static/media/web.5a1a18b0596beddcaef7.jpg",
+    "static/media/nss.jpg": "/UniversityWebsite/static/media/nss.625695f2fb472e83183d.jpg",
+    "static/media/ncc.jpg": "/UniversityWebsite/static/media/ncc.4569f100034830983bd4.jpg",
+    "static/media/cyber.jpg": "/UniversityWebsite/static/media/cyber.dfdc67c4421553634b12.jpg",
+    "static/media/award.jpg": "/UniversityWebsite/static/media/award.c4cdf215c5790ff4dd00.jpg",
+    "static/media/campus.jpg": "/UniversityWebsite/static/media/campus.747bcaceff7ab1721528.jpg",
+    "static/media/ds.jpg": "/UniversityWebsite/static/media/ds.57b6e516e040654165f4.jpg",
+    "static/media/gdsc.jpg": "/UniversityWebsite/static/media/gdsc.4ec3c68f7b623d154cd9.jpg",
+    "index.html": "/UniversityWebsite/index.html",
+    "main.f99d4735.css.map": "/UniversityWebsite/static/css/main.f99d4735.css.map",
+    "main.6b864f04.js.map": "/UniversityWebsite/static/js/main.6b864f04.js.map",
+    "453.915f51c6.chunk.js.map": "/UniversityWebsite/static/js/453.915f51c6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f99d4735.css",
+    "static/js/main.6b864f04.js"
+  ]
+}
